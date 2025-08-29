@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Blockchain Pro</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Blockchain Pro</h1>
+<section id="add-transaction">
+<h2>Ajouter une transaction</h2>
+<input type="text" id="tx" placeholder="Alice → Bob 10$">
+<button id="btn-add">Ajouter</button>
+</section>
+<section id="blockchain">
+<h2>Blockchain</h2>
+<div id="chain"></div>
+</section>
+<section id="modify-transaction">
+<h2>Modifier transaction</h2>
+<input type="number" id="index_mod" placeholder="Index">
+<input type="text" id="new_tx" placeholder="Nouvelle donnée">
+<button id="btn-modify">Modifier</button>
+</section>
+<p>Instructions:
+<ul>
+<li>Ajouter une transaction et cliquer sur Ajouter.</li>
+<li>Modifier une transaction avec index et nouvelle donnée.</li>
+<li>Blockchain valide = vert, sinon blocs rouges.</li>
+</ul>
+</p>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
